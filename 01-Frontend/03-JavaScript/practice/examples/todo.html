@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A small JavaScript todo app example.">
+    <title>JavaScript Todo Example</title>
+    <script src="todo.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>JavaScript Todo Example</h1>
+
+      <form data-todo-form>
+        <label for="todo-title">New task</label>
+        <input id="todo-title" name="title" type="text" required>
+        <button type="submit">Add task</button>
+      </form>
+
+      <p data-message aria-live="polite"></p>
+      <ul data-todo-list></ul>
+    </main>
+  </body>
+</html>
+

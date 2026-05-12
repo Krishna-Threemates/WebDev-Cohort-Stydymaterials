@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An accessible HTML form example with native validation.">
+    <title>Accessible Contact Form Example</title>
+  </head>
+  <body>
+    <header>
+      <a href="accessible-form.html">Form Example</a>
+      <nav aria-label="Main navigation">
+        <a href="basic-page.html">Basic page</a>
+        <a href="accessible-form.html">Contact form</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Accessible Contact Form</h1>
+      <p>All controls have labels, and native HTML validation handles common input mistakes.</p>
+
+      <form action="/contact" method="post" enctype="multipart/form-data">
+        <p>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required minlength="2" autocomplete="name">
+        </p>
+
+        <p>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required autocomplete="email">
+        </p>
+
+        <p>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required minlength="10"></textarea>
+        </p>
+
+        <fieldset>
+          <legend>Preferred reply method</legend>
+
+          <label>
+            <input type="radio" name="reply-method" value="email" required>
+            Email
+          </label>
+
+          <label>
+            <input type="radio" name="reply-method" value="phone">
+            Phone
+          </label>
+        </fieldset>
+
+        <p>
+          <label for="attachment">Attachment</label>
+          <input id="attachment" name="attachment" type="file" accept=".pdf,.png,.jpg,.jpeg">
+        </p>
+
+        <p>
+          <label>
+            <input type="checkbox" name="newsletter" value="yes">
+            Send me HTML practice tips
+          </label>
+        </p>
+
+        <button type="submit">Send message</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Form Example</p>
+    </footer>
+  </body>
+</html>
+

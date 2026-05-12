@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A responsive CSS card layout example.">
+    <title>CSS Card Layout Example</title>
+    <link rel="stylesheet" href="card-layout.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="card-layout.html">CSS Notes</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#lessons">Lessons</a>
+        <a href="#practice">Practice</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>Responsive CSS Card Layout</h1>
+        <p>Flexbox handles the header. Grid handles the card layout.</p>
+      </section>
+
+      <section id="lessons" class="cards" aria-label="CSS lessons">
+        <article class="card">
+          <h2>Selectors</h2>
+          <p>Target elements clearly without creating specificity problems.</p>
+        </article>
+
+        <article class="card">
+          <h2>Box Model</h2>
+          <p>Control spacing with content, padding, border, and margin.</p>
+        </article>
+
+        <article class="card">
+          <h2>Layout</h2>
+          <p>Use Flexbox for one axis and Grid for rows and columns.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <p>&copy; 2026 CSS Notes</p>
+    </footer>
+  </body>
+</html>
+
